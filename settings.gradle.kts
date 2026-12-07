@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -24,3 +25,14 @@ dependencyResolutionManagement {
 
 rootProject.name = "Kilo"
 include(":app")
+include(":core:model")
+include(":core:domain")
+include(":core:data")
+include(":core:database")
+include(":core:network")
+include(":core:designsystem")
+include(":core:ui")
+include(":feature:log")
+include(":feature:scan")
+include(":feature:history")
+include(":feature:targets")

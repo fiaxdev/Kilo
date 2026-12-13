@@ -12,14 +12,14 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.hilt.navigation.compose.hiltViewModel
 import com.fiax.kilo.core.designsystem.component.KiloCard
 import com.fiax.kilo.core.ui.LoadingState
 
 @Composable
 fun LogRoute(
     modifier: Modifier = Modifier,
-    viewModel: LogViewModel = viewModel()
+    viewModel: LogViewModel = hiltViewModel()
 ) {
     val state by viewModel.uiState.collectAsState()
     LogScreen(state = state, modifier = modifier)

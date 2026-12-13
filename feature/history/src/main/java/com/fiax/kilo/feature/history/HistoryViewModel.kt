@@ -1,8 +1,11 @@
 package com.fiax.kilo.feature.history
 
 import com.fiax.kilo.core.ui.MviViewModel
+import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 
-class HistoryViewModel : MviViewModel<HistoryUiState, HistoryUiIntent, HistoryUiEffect>(HistoryUiState()) {
+@HiltViewModel
+class HistoryViewModel @Inject constructor() : MviViewModel<HistoryUiState, HistoryUiIntent, HistoryUiEffect>(HistoryUiState()) {
 
     init {
         sendIntent(HistoryUiIntent.LoadHistory)

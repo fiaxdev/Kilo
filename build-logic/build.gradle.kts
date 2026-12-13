@@ -8,6 +8,8 @@ dependencies {
     compileOnly(libs.android.gradlePlugin)
     compileOnly(libs.kotlin.gradlePlugin)
     compileOnly(libs.compose.compiler.gradlePlugin)
+    compileOnly(libs.hilt.gradlePlugin)
+    compileOnly(libs.ksp.gradlePlugin)
 }
 
 gradlePlugin {
@@ -31,6 +33,10 @@ gradlePlugin {
         register("jvmLibrary") {
             id = "kilo.jvm.library"
             implementationClass = "com.fiax.kilo.buildlogic.JvmLibraryConventionPlugin"
+        }
+        register("androidHilt") {
+            id = "kilo.android.hilt"
+            implementationClass = "com.fiax.kilo.buildlogic.AndroidHiltConventionPlugin"
         }
     }
 }

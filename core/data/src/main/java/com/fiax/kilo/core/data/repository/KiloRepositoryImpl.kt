@@ -6,10 +6,13 @@ import com.fiax.kilo.core.model.KiloTarget
 import com.fiax.kilo.core.model.LogEntry
 import com.fiax.kilo.core.model.ScanResult
 import com.fiax.kilo.core.network.NetworkDataSource
+import javax.inject.Inject
+import javax.inject.Singleton
 
-class KiloRepositoryImpl(
-    private val localDataSource: LocalDataSource = LocalDataSource(),
-    private val networkDataSource: NetworkDataSource = NetworkDataSource()
+@Singleton
+class KiloRepositoryImpl @Inject constructor(
+    private val localDataSource: LocalDataSource,
+    private val networkDataSource: NetworkDataSource
 ) : KiloRepository {
 
     override suspend fun getTargets(): List<KiloTarget> {

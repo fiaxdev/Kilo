@@ -20,7 +20,9 @@ import com.fiax.kilo.feature.history.HistoryRoute
 import com.fiax.kilo.feature.log.LogRoute
 import com.fiax.kilo.feature.scan.ScanRoute
 import com.fiax.kilo.feature.targets.TargetsRoute
+import dagger.hilt.android.AndroidEntryPoint
 
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

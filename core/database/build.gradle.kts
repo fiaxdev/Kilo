@@ -1,5 +1,6 @@
 plugins {
     id("kilo.android.library")
+    id("kilo.android.hilt")
 }
 
 android {

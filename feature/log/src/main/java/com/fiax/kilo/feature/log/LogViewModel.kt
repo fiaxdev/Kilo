@@ -2,8 +2,11 @@ package com.fiax.kilo.feature.log
 
 import com.fiax.kilo.core.model.LogEntry
 import com.fiax.kilo.core.ui.MviViewModel
+import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 
-class LogViewModel : MviViewModel<LogUiState, LogUiIntent, LogUiEffect>(LogUiState()) {
+@HiltViewModel
+class LogViewModel @Inject constructor() : MviViewModel<LogUiState, LogUiIntent, LogUiEffect>(LogUiState()) {
 
     init {
         sendIntent(LogUiIntent.LoadLog)

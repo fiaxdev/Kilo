@@ -2,8 +2,11 @@ package com.fiax.kilo.feature.scan
 
 import com.fiax.kilo.core.model.ScanResult
 import com.fiax.kilo.core.ui.MviViewModel
+import dagger.hilt.android.lifecycle.HiltViewModel
+import javax.inject.Inject
 
-class ScanViewModel : MviViewModel<ScanUiState, ScanUiIntent, ScanUiEffect>(ScanUiState()) {
+@HiltViewModel
+class ScanViewModel @Inject constructor() : MviViewModel<ScanUiState, ScanUiIntent, ScanUiEffect>(ScanUiState()) {
 
     override suspend fun handleIntent(intent: ScanUiIntent) {
         when (intent) {
